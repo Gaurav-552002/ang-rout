@@ -1,0 +1,12 @@
+nav{
+    display: flex;
+    align-items: center ;
+    justify-content: space-around;
+    padding-left: 40%;
+    background-color: aquamarine;
+    font-size: 25px;
+}
+
+a{
+    text-decoration: none;
+}
